@@ -1,7 +1,8 @@
 # Team Platform Measurement OCR
 
-[Download the corresponding source](https://github.com/a277074208-a11y/team-platform-ocr-source/releases/download/ocr-source-413d80c-20261207/measurement-ocr-corresponding-source.zip) for application commit 413d80c9f20995a48e4db50567d539e18d87bfd4.
+Each release provides the corresponding source for one application revision. Download the attached measurement-ocr-corresponding-source.zip from the matching release.
 
-SHA-256: f65784de2e51804912c0de6d954561078b75bc0aa10a286dbb7a75043ea895ef
+- [e39a609 source release](https://github.com/a277074208-a11y/team-platform-ocr-source/releases/tag/ocr-source-e39a609-20261207)
+- [413d80c source release](https://github.com/a277074208-a11y/team-platform-ocr-source/releases/tag/ocr-source-413d80c-20261207)
 
-See the [release page](https://github.com/a277074208-a11y/team-platform-ocr-source/releases/tag/ocr-source-413d80c-20261207) for the versioned archive. The attached ZIP includes the GNU Affero General Public License v3, upstream notices, build instructions and synthetic examples.
+The release archives include the GNU Affero General Public License v3, upstream notices, build instructions and synthetic examples.
